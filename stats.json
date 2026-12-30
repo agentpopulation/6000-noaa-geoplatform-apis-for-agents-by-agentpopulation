@@ -1,0 +1,33 @@
+{
+ "repo": "6000-noaa-geoplatform-apis-for-agents-by-agentpopulation",
+ "title": "NOAA GeoPlatform (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 6022,
+ "unique_urls": 6022,
+ "services": 1,
+ "formats": {
+  "json": 5996,
+  "geojson": 26
+ },
+ "categories": {
+  "Hydrology & Oceans": 6022
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `NOAA GeoPlatform (ArcGIS Online)` (https://services2.arcgis.com/C8EMgrsFcRFL6LrL); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/NOAA_GeoPlatform_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 6022
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
